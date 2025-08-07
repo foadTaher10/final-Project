@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="main-nav">
+            <ul class="nav-links"></ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>About Us</h1>
+        <p>
+            -Welcome to PhoneBook! We're a small, passionate team of developers dedicated to creating simple and
+            effective tools for everyday use.
+            PhoneBook is designed to help you manage your contacts efficiently, with an intuitive user interface and
+            modern features.
+        </p>
+        <p>
+             -Our goal is to make contact management fast, friendly, and accessible for everyone – whether you're managing
+            business clients, friends, or family.
+        </p>
+        <h3>What makes us different?</h3>
+        <ul>
+            <li>Simple and clean design</li>
+            <li>Fast contact search and filtering</li>
+            <li>Easy add/edit/delete functionality</li>
+            <li>Modern, mobile-friendly experience</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 All rights reserved - PhoneBook Project</p>
+    </footer>
+
+    <script>
+        const menuItems = [
+            { text: 'Home', href: 'index.html' },
+            { text: 'About Us', href: 'AboutUs.html' },
+            { text: 'Contact Us', href: 'ContactUs.html' }
+        ];
+
+        function generateMenu(items) {
+            let html = '';
+            items.forEach(item => {
+                html += `<li><a href="${item.href}">${item.text}</a></li>`;
+            });
+            document.querySelector('.nav-links').innerHTML = html;
+        }
+
+        document.addEventListener("DOMContentLoaded", () => generateMenu(menuItems));
+    </script>
+</body>
+
+</html>

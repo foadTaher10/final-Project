@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phone Book</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <nav class="main-nav">
+            <ul class="nav-links"></ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1>Phone Book</h1>
+            <div class="phonebook">
+                <div class="top-bar">
+                    <span class="contact-count">0 people</span>
+                    <input type="text" class="contact-search" placeholder="Search..." />
+                    <button class="add-btn">
+                        <img src="./images/user-add.png" alt="Add" />
+                    </button>
+                    <button class="delete-btn">
+                        <img src="./images/trash.png" alt="Delete All" />
+                    </button>
+                </div>
+
+                <ul class="contact-list"></ul>
+
+                <!-- פופאפ פרטי איש קשר -->
+                <div class="popup-overlay details-popup">
+                    <div class="popup">
+                        <h3>Contact Details</h3>
+                        <p class="popup-name"></p>
+                        <p class="popup-phone"></p>
+                        <p class="popup-email"></p>
+                        <p class="popup-address"></p>
+                        <button class="popup-close-btn">Close</button>
+                    </div>
+                </div>
+
+                <!-- פופאפ הוספה/עריכה -->
+                <div class="popup-overlay add-popup">
+                    <div class="popup">
+                        <h3 class="popup-title">Add/Edit Contact</h3>
+                        <input type="text" placeholder="Full Name" class="add-name" />
+                        <input type="text" placeholder="Phone Number" class="add-phone" />
+                        <input type="text" placeholder="Email" class="add-email" />
+                        <input type="text" placeholder="Address" class="add-address" />
+                        <input type="text" placeholder="Image URL" class="add-image" />
+                        <button class="save-contact-btn">Save</button>
+                        <button class="popup-close-btn">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 All rights reserved - Phone Book Project</p>
+    </footer>
+
+    <script src="js.js"></script>
+</body>
+
+</html>
